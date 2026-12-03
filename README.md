@@ -1,16 +1,41 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Ahmed Karim</h1>
 
-<!--
-**ahmed-karim1/ahmed-karim1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Computer Science | Aspiring Software Developer
+</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🎓 Computer Science
+- 💻 Passionate about Software Development
+- 🌱 Currently improving my programming skills
+- 🧠 Interested in Problem Solving
+- 🚀 Building my technical knowledge through projects
+- 🎯 Always learning and improving
+- 📍 Based in Egypt
+
+---
+
+## 📚 Areas of Interest
+
+- Software Development
+- Web Development
+- Object-Oriented Programming
+- Data Structures & Algorithms
+- Problem Solving
+
+---
+
+## 🤝 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-karim1)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmed-karim1)
+
+---
+
+<p align="center">
+  💡 Learn. Build. Improve. Repeat.
+</p>
